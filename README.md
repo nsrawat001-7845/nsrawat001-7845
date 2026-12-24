@@ -1,29 +1,33 @@
-# Hi, I’m Narendra Singh Rawat 👋
+# Narendra Singh Rawat
 
-**Aspiring AI engineer · Learning Python and Git**
+**Python · Object-oriented programming · Aspiring AI engineer**
 
-I learn by building small Python programs. I start with a rule, turn it into code, and test what happens at the boundaries.
+I build small Python programs that turn everyday rules into code. How should an account handle a withdrawal that exceeds its balance? What changes when a student scores 33 instead of 32? These are the questions I use to practise Python.
 
-### Python projects I’ve built
+[Connect on LinkedIn](https://www.linkedin.com/in/narendra-rawat-762306406) · [Browse my repositories](https://github.com/nsrawat001-7845?tab=repositories)
 
-| Project | What it does |
+## Selected Python projects
+
+| Project | What to look for in the code |
 | --- | --- |
-| [Student Grade System](https://github.com/nsrawat001-7845/oop-student-grade-system) | Turn marks into grades using a Student class. |
-| [Temperature Converter](https://github.com/nsrawat001-7845/oop-temperture-converter) | Convert Celsius to Fahrenheit using a Python class. |
-| [One Class, Two Objects](https://github.com/nsrawat001-7845/oop-one-class-two-object-one-method) | Use one method on two accounts while keeping their balances separate. |
-| [Bank Withdrawal System](https://github.com/nsrawat001-7845/oop-bank-balance-withdrawl-system) | Check available funds before updating a balance. |
-| [Bank Account Management](https://github.com/nsrawat001-7845/Bank-Account-Management-System) | Track deposits, withdrawals and transaction status with nested dictionaries. |
-| [Hospital Billing](https://github.com/nsrawat001-7845/Hospital-Patient-Billing-Management-System) | Calculate patient bills, discounts and hospital revenue. |
-| [Shopping Bill](https://github.com/nsrawat001-7845/Shopping-Bill-Management-System) | Combine prices and quantities, then apply discounts at checkout. |
-| [Employee Salary Management](https://github.com/nsrawat001-7845/Employee-Salary-Management-system) | Work with employee salary records. |
-| [Simple Calculator](https://github.com/nsrawat001-7845/my-project/blob/main/simple%20calculator.py) | Perform basic arithmetic. |
-| [Student Management](https://github.com/nsrawat001-7845/my-project/blob/main/student%20management%20system.py) | Manage student records. |
+| [Bank Account Management](https://github.com/nsrawat001-7845/Bank-Account-Management-System) | How nested dictionaries track deposits, withdrawals and transaction status. |
+| [Hospital Billing](https://github.com/nsrawat001-7845/Hospital-Patient-Billing-Management-System) | How patient charges and discounts feed into total hospital revenue. |
+| [Bank Withdrawal System](https://github.com/nsrawat001-7845/oop-bank-balance-withdrawl-system) | How a method checks available funds before changing an account balance. |
+| [Student Grade System](https://github.com/nsrawat001-7845/oop-student-grade-system) | How one method assigns grades to different students. A score of 32 fails, while 33 earns a C. |
 
-### What I’m learning next
+### More programs I’ve built
 
-- **Python** — Test the grading rules at 32, 33, 89 and 90, then handle marks outside 0–100.
-- **Git** — Practice making small commits and reviewing changes.
-- **Machine learning** — Explore how TensorFlow learns to recognise handwritten digits from examples.
+- [Shopping Bill](https://github.com/nsrawat001-7845/Shopping-Bill-Management-System) — Combine prices and quantities, then apply discounts at checkout.
+- [Employee Salary Management](https://github.com/nsrawat001-7845/Employee-Salary-Management-system) — Work with employee salary records.
+- [Student Management](https://github.com/nsrawat001-7845/my-project/blob/main/student%20management%20system.py) — Manage student records.
+- [One Class, Two Objects](https://github.com/nsrawat001-7845/oop-one-class-two-object-one-method) — Use one method on two accounts while keeping their balances separate.
+- [Temperature Converter](https://github.com/nsrawat001-7845/oop-temperture-converter) — Convert Celsius to Fahrenheit with a Python class.
+- [Simple Calculator](https://github.com/nsrawat001-7845/my-project/blob/main/simple%20calculator.py) — Perform basic arithmetic.
+
+## What I’m learning next
+
+- **Python and Git** — Test boundary values, handle invalid inputs and review changes in small commits.
+- **Machine learning** — Use TensorFlow to explore how a model learns to recognise handwritten digits from examples.
 
 ### GitHub activity
 
