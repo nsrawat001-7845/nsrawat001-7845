@@ -4,11 +4,20 @@
 
 I learn by building small Python programs. I start with a rule, turn it into code, and test what happens at the boundaries.
 
-### What I’m building
+### Python projects I’ve built
 
-[**Student Grade System**](https://github.com/nsrawat001-7845/oop-student-grade-system) · Python
-
-What happens when a student scores exactly 33? My program uses a Student class to turn marks into grades. I’m using it to explore how two students can share the same method and get different results.
+| Project | What it does |
+| --- | --- |
+| [Student Grade System](https://github.com/nsrawat001-7845/oop-student-grade-system) | Turn marks into grades using a Student class. |
+| [Temperature Converter](https://github.com/nsrawat001-7845/oop-temperture-converter) | Convert Celsius to Fahrenheit using a Python class. |
+| [One Class, Two Objects](https://github.com/nsrawat001-7845/oop-one-class-two-object-one-method) | Use one method on two accounts while keeping their balances separate. |
+| [Bank Withdrawal System](https://github.com/nsrawat001-7845/oop-bank-balance-withdrawl-system) | Check available funds before updating a balance. |
+| [Bank Account Management](https://github.com/nsrawat001-7845/Bank-Account-Management-System) | Track deposits, withdrawals and transaction status with nested dictionaries. |
+| [Hospital Billing](https://github.com/nsrawat001-7845/Hospital-Patient-Billing-Management-System) | Calculate patient bills, discounts and hospital revenue. |
+| [Shopping Bill](https://github.com/nsrawat001-7845/Shopping-Bill-Management-System) | Combine prices and quantities, then apply discounts at checkout. |
+| [Employee Salary Management](https://github.com/nsrawat001-7845/Employee-Salary-Management-system) | Work with employee salary records. |
+| [Simple Calculator](https://github.com/nsrawat001-7845/my-project/blob/main/simple%20calculator.py) | Perform basic arithmetic. |
+| [Student Management](https://github.com/nsrawat001-7845/my-project/blob/main/student%20management%20system.py) | Manage student records. |
 
 ### What I’m learning next
 
