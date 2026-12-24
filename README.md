@@ -1,6 +1,7 @@
 # Narendra Singh Rawat
 
-**Python · Object-oriented programming · Aspiring AI engineer**
+**Aspiring AI Engineer**  
+Learning Python and Object-Oriented Programming (OOP) while exploring AI and Machine Learning.
 
 I build small Python programs that turn everyday rules into code. How should an account handle a withdrawal that exceeds its balance? What changes when a student scores 33 instead of 32? These are the questions I use to practise Python.
 
